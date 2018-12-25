@@ -14,4 +14,6 @@
 ### 3.CI
 
 ![](https://github.com/gavinldc/displat/blob/master/RemoteSystemsTempFiles/%E7%B3%BB%E7%BB%9F%E7%89%A9%E7%90%86%E6%9E%B6%E6%9E%84%E5%9B%BE.png)    
+
+### 详细方案请联系80647092@qq.com,承接棋牌，BC类解决方案
         
